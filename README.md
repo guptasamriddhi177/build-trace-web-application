@@ -1,4 +1,4 @@
-# TRACE 🔎
+# TRACE
 
 ### okay but hear me out...
 
@@ -52,7 +52,7 @@ honestly? anyone who's curious.
 
 you don't need to be some genius researcher or tech expert to get involved. being curious is enough.
 
-## THE BIGGER PICTURE 🚀
+## THE BIGGER PICTURE:)
 
 okay, now here's where it gets interesting.
 
@@ -128,6 +128,6 @@ still building. still learning. still figuring things out.
 
 anyway, if you've made it this far, you're officially part of the rabbit hole.
 
-DON'T JUST SCROLL PAST IT. TRACE IT. 🔎
+DON'T JUST SCROLL PAST IT. TRACE IT.
 
 made with curiosity, late-night ideas and an unreasonable number of open tabs.
